@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- `README.md` — restructured for clarity: added a **Prerequisites** section (Node.js ≥ 20); added collapsible per-client configuration blocks (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Cline, Zed); moved each tool in the **Reference** section into its own collapsible block; removed the duplicated **Development** and **Project Structure** sections (now link to `CONTRIBUTING.md` and `ARCHITECTURE.md`); removed the LobeHub badge.
+
 ## [1.2.0] - 2026-04-22
 
 ### Added
